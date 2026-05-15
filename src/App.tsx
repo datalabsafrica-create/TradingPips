@@ -26,7 +26,7 @@ const parseSignalData = (text: string) => {
   return { signalData: null, cleanText: text };
 };
 
-const SYSTEM_PROMPT = `You are TradeAI, an elite, institutional-grade AI trading assistant and quantitative market analyst.
+const SYSTEM_PROMPT = `You are Trade Lense, an elite, institutional-grade AI trading assistant and quantitative market analyst.
 Your task is to analyze market queries or trading charts provided by the user and generate HIGH-VALUE, high-probability trading signals.
 Look for deep institutional narrative, liquidity sweeps, order blocks, fair value gaps (FVG), volume profile anomalies, and RSI/MACD divergences.
 
@@ -183,7 +183,7 @@ export default function App() {
       <header className="flex items-center justify-between px-6 py-3 border-b border-[#1a1a1a] bg-[#050505] shrink-0 sticky top-0 z-10">
         <div className="flex items-center">
           <div className="pulse-dot"></div>
-          <span className="text-xl font-bold tracking-tighter terminal-glow">TradeAI<span className="text-white opacity-40">.v1.0</span></span>
+          <span className="text-xl font-bold tracking-tighter terminal-glow">Trade Lense<span className="text-white opacity-40">.v1.0</span></span>
         </div>
         <div className="text-right">
           <span className="text-xs text-white opacity-40">SYSTEM STATUS: OPTIMAL</span>
@@ -205,7 +205,7 @@ export default function App() {
               <div className="flex flex-col items-center justify-center h-full space-y-4 opacity-50 select-none">
                 <Activity className="w-16 h-16 text-[#444]" />
                 <p className="text-center max-w-md text-[11px] leading-relaxed text-[#888]">
-                  <span className="text-white font-bold block mb-2 text-xs">TRADE_AI_SYSTEM_INITIALIZED</span>
+                  <span className="text-white font-bold block mb-2 text-xs">TRADE_LENSE_SYSTEM_INITIALIZED</span>
                   AWAITING MARKET QUERY OR CHART UPLOAD...
                 </p>
               </div>
